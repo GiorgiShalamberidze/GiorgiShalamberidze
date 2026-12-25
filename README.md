@@ -1,68 +1,79 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Giorgi;I+build+AI+systems+that+ship;Automation+%C2%B7+Analytics+%C2%B7+Full-Stack" alt="Typing SVG" />
-
-  <p>
-    <b>AI Automation Builder</b> · Full-Stack Developer · Georgia 🇬🇪
-  </p>
-
-  <p>
-    I turn messy real-world workflows into reliable AI products —<br/>
-    call analytics, chatbots, and agentic systems that teams actually use.
-  </p>
-
-  <p>
-    <a href="https://github.com/GiorgiShalamberidze">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://www.linkedin.com/in/giorgi-shalamberidze-2490632aa/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-  </p>
-</div>
-
----
-
-### What I build
-
-| Area | Focus |
-|------|--------|
-| **AI Analytics** | Call-center intelligence — transcription, classification, operator scoring |
-| **Chatbots** | Messenger & Instagram bots for real customer conversations |
-| **Agentic systems** | RAG pipelines that answer from your own data, not just prompts |
-| **Full-stack apps** | React/Node products deployed with Docker, Railway, Supabase |
-
----
-
-### Tech I use daily
-
-**Languages & runtime**  
-`TypeScript` `JavaScript` `Python` `HTML` `CSS` `Node.js`
-
-**Frontend**  
-`React` `Next.js` `Tailwind` `Bootstrap` `Figma`
-
-**Backend & data**  
-`Express` `NestJS` `Supabase` `MongoDB` `Firebase`
-
-**AI & infra**  
-`Gemini` `RAG` `Docker` `Railway` `Linux` `Git` `GitHub`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs,express,python,html,css,bootstrap,tailwind,mongodb,supabase,firebase,docker,linux,git,github,figma" alt="Tech stack" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/overview-mobile.svg" />
+  <img src="assets/overview.svg" width="100%" alt="Hi, I'm Giorgi, full-stack and AI automation developer from Georgia. Projects: Statica, PM-Tool and MEAMA Super App." />
+</picture>
 </p>
 
+I turn messy real-world workflows into reliable AI products: call analytics, chatbots and agentic systems that teams actually use.
+
+<a href="https://www.linkedin.com/in/giorgi-shalamberidze-2490632aa/"><img src="assets/linkedin.svg" height="42" alt="Message me on LinkedIn" /></a>
+
+## Selected work
+
+**Statica: call-center analytics**<br/>
+Transcribes calls, classifies them and scores operators, so managers can see what is happening on the phones.<br/>
+`Node.js` `Python` `Supabase`
+
+**PM-Tool: project management**<br/>
+A custom project management tool, built as a TypeScript monorepo with a background job queue.<br/>
+`NestJS` `React 19` `PostgreSQL` `Prisma` `pg-boss`
+
+**MEAMA Super App: mobile**<br/>
+A mobile app for the MEAMA brand.<br/>
+`React Native`
+
+I also build Messenger and Instagram bots for real customer conversations, and RAG pipelines that answer from your own data.
+
+## Stack
+
+**Languages**
+
+<p>
+  <img src="assets/typescript.svg" height="34" alt="TypeScript" />
+  <img src="assets/javascript.svg" height="34" alt="JavaScript" />
+  <img src="assets/python.svg" height="34" alt="Python" />
+</p>
+
+**Interfaces**
+
+<p>
+  <img src="assets/react.svg" height="34" alt="React" />
+  <img src="assets/next-js.svg" height="34" alt="Next.js" />
+  <img src="assets/react-native.svg" height="34" alt="React Native" />
+  <img src="assets/tailwind-css.svg" height="34" alt="Tailwind CSS" />
+  <img src="assets/figma.svg" height="34" alt="Figma" />
+</p>
+
+**Backend and data**
+
+<p>
+  <img src="assets/node-js.svg" height="34" alt="Node.js" />
+  <img src="assets/nestjs.svg" height="34" alt="NestJS" />
+  <img src="assets/express.svg" height="34" alt="Express" />
+  <img src="assets/postgresql.svg" height="34" alt="PostgreSQL" />
+  <img src="assets/prisma.svg" height="34" alt="Prisma" />
+  <img src="assets/supabase.svg" height="34" alt="Supabase" />
+  <img src="assets/mongodb.svg" height="34" alt="MongoDB" />
+  <img src="assets/firebase.svg" height="34" alt="Firebase" />
+</p>
+
+**AI and infrastructure**
+
+<p>
+  <img src="assets/gemini.svg" height="34" alt="Gemini" />
+  <img src="assets/docker.svg" height="34" alt="Docker" />
+  <img src="assets/railway.svg" height="34" alt="Railway" />
+  <img src="assets/linux.svg" height="34" alt="Linux" />
+  <img src="assets/git.svg" height="34" alt="Git" />
+</p>
+
+## Currently leveling up
+
+- System design for production AI pipelines
+- CI/CD, observability and safer deploys
+- Fewer demos, more durable systems
+
 ---
 
-### Currently leveling up
-
-- System design for production AI pipelines  
-- DevOps: CI/CD, observability, safer deploys  
-- Shipping fewer demos — more durable systems  
-
-
-<div align="center">
-  <sub>
-    Open to collaboration on AI automation, analytics products, and full-stack builds.<br/>
-    Best way to reach me → <a href="https://www.linkedin.com/in/giorgi-shalamberidze-2490632aa/">LinkedIn</a>
-  </sub>
-</div>
+Open to collaboration on full-stack builds, AI automation and analytics products. [LinkedIn](https://www.linkedin.com/in/giorgi-shalamberidze-2490632aa/) is the best way to reach me.
