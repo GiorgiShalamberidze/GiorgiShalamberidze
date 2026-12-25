@@ -12,16 +12,31 @@ I turn messy real-world workflows into reliable AI products: call analytics, cha
 ## Selected work
 
 **Statica: call-center analytics**<br/>
-Transcribes calls, classifies them and scores operators, so managers can see what is happening on the phones.<br/>
-`Node.js` `Python` `Supabase`
+Transcribes calls, classifies them and scores operators, so managers can see what is happening on the phones.
+
+<p>
+  <img src="assets/node-js.svg" height="28" alt="Node.js" />
+  <img src="assets/python.svg" height="28" alt="Python" />
+  <img src="assets/supabase.svg" height="28" alt="Supabase" />
+</p>
 
 **PM-Tool: project management**<br/>
-A custom project management tool, built as a TypeScript monorepo with a background job queue.<br/>
-`NestJS` `React 19` `PostgreSQL` `Prisma` `pg-boss`
+A custom project management tool, built as a TypeScript monorepo with a background job queue.
+
+<p>
+  <img src="assets/nestjs.svg" height="28" alt="NestJS" />
+  <img src="assets/react.svg" height="28" alt="React" />
+  <img src="assets/postgresql.svg" height="28" alt="PostgreSQL" />
+  <img src="assets/prisma.svg" height="28" alt="Prisma" />
+  <img src="assets/pg-boss.svg" height="28" alt="pg-boss" />
+</p>
 
 **MEAMA Super App: mobile**<br/>
-A mobile app for the MEAMA brand.<br/>
-`React Native`
+A mobile app for the MEAMA brand.
+
+<p>
+  <img src="assets/react-native.svg" height="28" alt="React Native" />
+</p>
 
 I also build Messenger and Instagram bots for real customer conversations, and RAG pipelines that answer from your own data.
 
