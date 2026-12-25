@@ -9,8 +9,6 @@ I turn messy real-world workflows into reliable AI products: call analytics, cha
 
 <a href="https://www.linkedin.com/in/giorgi-shalamberidze-2490632aa/"><img src="assets/linkedin.svg" height="42" alt="Message me on LinkedIn" /></a>
 
-## Selected work
-
 **Statica: call-center analytics**<br/>
 Transcribes calls, classifies them and scores operators, so managers can see what is happening on the phones.
 
